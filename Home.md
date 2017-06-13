@@ -1,4 +1,4 @@
-1: Copy/Paste the code found [here](https://github.com/acavataio/ITC-136/blob/master/Scripting%20Lab%202), into VIM and save file as "refscript.sh" under your home directory.  
+1: Copy and Paste the code found [here](https://github.com/acavataio/ITC-136/blob/master/Scripting%20Lab%202), into VIM text editor and save as "refscript.sh" under home.  
   
 2: In the same directory, type "chmod +x refscript.sh" to make script executable.    
 
